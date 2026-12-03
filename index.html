@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DreamHome - Real Estate</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">DreamHome.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <h1>Find Your Dream Home</h1>
+
+                <p>
+                    Discover the perfect property for you and
+                    your family. Find a place where your dreams
+                    come true.
+                </p>
+
+                <a href="#properties" class="btn">
+                    Explore Properties
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Property Section -->
+        <section class="properties" id="properties">
+
+            <h2>Latest Properties</h2>
+
+            <p class="subtitle">
+                Explore our latest available properties.
+            </p>
+
+            <!-- Property Filters -->
+            <aside class="filters">
+
+                <label for="location">Location:</label>
+
+                <select id="location">
+                    <option>All Locations</option>
+                    <option>Delhi</option>
+                    <option>Gurgaon</option>
+                    <option>Noida</option>
+                </select>
+
+                <label for="type">Property Type:</label>
+
+                <select id="type">
+                    <option>All Types</option>
+                    <option>Apartment</option>
+                    <option>Villa</option>
+                    <option>House</option>
+                </select>
+
+                <button type="button">Search</button>
+
+            </aside>
+
+
+            <!-- Property Cards -->
+            <div class="property-container">
+
+                <article class="property-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700"
+                        alt="Beautiful modern house">
+
+                    <div class="card-content">
+
+                        <h3>Modern Family House</h3>
+
+                        <p>Gurgaon, Haryana</p>
+
+                        <h4>₹85,00,000</h4>
+
+                        <p>3 Bedrooms | 2 Bathrooms</p>
+
+                        <a href="#contact" class="card-btn">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="property-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700"
+                        alt="Modern luxury apartment">
+
+                    <div class="card-content">
+
+                        <h3>Luxury Apartment</h3>
+
+                        <p>Delhi, India</p>
+
+                        <h4>₹65,00,000</h4>
+
+                        <p>2 Bedrooms | 2 Bathrooms</p>
+
+                        <a href="#contact" class="card-btn">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="property-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700"
+                        alt="Beautiful independent villa">
+
+                    <div class="card-content">
+
+                        <h3>Beautiful Villa</h3>
+
+                        <p>Noida, Uttar Pradesh</p>
+
+                        <h4>₹1,20,00,000</h4>
+
+                        <p>4 Bedrooms | 3 Bathrooms</p>
+
+                        <a href="#contact" class="card-btn">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about" id="about">
+
+            <h2>Why Choose DreamHome?</h2>
+
+            <div class="about-container">
+
+                <article>
+                    <h3>Best Properties</h3>
+                    <p>
+                        We help you find quality properties
+                        according to your needs.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Trusted Agents</h3>
+                    <p>
+                        Our experienced agents help you
+                        throughout your property journey.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Easy Process</h3>
+                    <p>
+                        Finding your dream home is simple
+                        and convenient with us.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Agents Section -->
+        <section class="agents" id="agents">
+
+            <h2>Meet Our Agents</h2>
+
+            <div class="agent-container">
+
+                <article class="agent-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300"
+                        alt="Real estate agent">
+
+                    <h3>Rahul Sharma</h3>
+
+                    <p>Property Consultant</p>
+
+                </article>
+
+                <article class="agent-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300"
+                        alt="Real estate agent">
+
+                    <h3>Priya Singh</h3>
+
+                    <p>Senior Agent</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>Have questions? Send us an inquiry.</p>
+
+            <form>
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message"
+                    required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+
+        <h3>DreamHome.</h3>
+
+        <p>Find your dream home with us.</p>
+
+        <p>© 2026 DreamHome. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
